@@ -12,6 +12,14 @@ format:
 filters:
   - custom-callouts
 callout-appearance: simple
+pagetitle: "Visualizing time with ggtime's grammar of temporal graphics"
+date: 2025-08-09
+author: "Mitchell O'Hara-Wild"
+citation:
+  event-title: "useR! 2025"
+  event-place: "Durham, NC, USA"
+slides-hub:
+  slug: user2025
 ---
 
 ## {}

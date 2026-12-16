@@ -20,6 +20,7 @@ citation:
   event-place: "Durham, NC, USA"
 slides-hub:
   slug: user2025
+  video: https://www.youtube.com/watch?v=OvitQNBCtks
 ---
 
 ## {}

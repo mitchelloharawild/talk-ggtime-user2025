@@ -18,6 +18,7 @@ author: "Mitchell O'Hara-Wild"
 citation:
   event-title: "useR! 2025"
   event-place: "Durham, NC, USA"
+image: preview.png
 slides-hub:
   slug: user2025
   video: https://www.youtube.com/watch?v=OvitQNBCtks

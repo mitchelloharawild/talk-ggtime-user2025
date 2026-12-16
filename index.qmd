@@ -19,7 +19,8 @@ citation:
   event-title: "useR! 2025"
   event-place: "Durham, NC, USA"
 image: preview.png
-slides-hub:
+hub:
+  repo: mitchelloharawild/slides
   slug: user2025
   video: https://www.youtube.com/watch?v=OvitQNBCtks
 ---
